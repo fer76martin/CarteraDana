@@ -1,0 +1,12 @@
+{
+  "projectId": "cartera-danae",
+  "appId": "1:878249660671:web:fbf8c14bd61dc5271c3cca",
+  "apiKey": "AIzaSyB31f3lXEIHMABpwFMbUBCtnx-JQyqT8wE",
+  "authDomain": "cartera-danae.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "cartera-danae.firebasestorage.app",
+  "messagingSenderId": "878249660671",
+  "measurementId": "",
+  "oAuthClientId": "",
+  "recaptchaSiteKey": ""
+}
