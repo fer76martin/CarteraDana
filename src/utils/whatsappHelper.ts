@@ -337,7 +337,7 @@ export function buildOverduePaymentWhatsAppMessage(params: OverduePaymentParams)
   const dueDate = params.dueDate.trim() || 'pasado mes';
 
   return `Hola, *${clientName}*, ¿qué tal tu semana?
-Te escribimos de *Servicio al Cliente de Martín Madera Consultores*.
+Te escribimos de *Servicio al Cliente de Danae Ruiz*.
 
 Solo pasamos a dejarte un recordatorio rápido sobre tu ${paymentConcept} de *${policyType}* del pasado *${dueDate}*, ya que aún nos figura pendiente de aplicación.
 
