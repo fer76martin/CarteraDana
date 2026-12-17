@@ -27,7 +27,7 @@ export const DEFAULT_MASTER_USER: AppUser = {
   id: MASTER_USER_ID,
   username: 'DANAE',
   password: 'Ruiz2027*',
-  displayName: 'Danael Ruiz',
+  displayName: 'Danae Ruiz',
   role: 'master',
   active: true,
 };
