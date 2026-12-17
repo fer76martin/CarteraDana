@@ -211,7 +211,7 @@ export function computePolicyRenewalParams(
 export function buildRenewalWhatsAppMessage(params: WhatsAppMessageParams): string {
   const greeting = params.greeting.trim() || getTimeBasedGreeting();
   const sender = params.senderName.trim() || 'Sandy';
-  const team = params.teamLeader.trim() || 'Lic Fernando Martin';
+  const team = params.teamLeader.trim() || 'Lic Danael Ruiz';
   const month = params.renewalMonth.trim().toUpperCase() || 'ESTE MES';
   const policyType = params.policyType.trim() || 'GMM';
   const vigencia = `${params.vigenciaStart.trim()} al ${params.vigenciaEnd.trim()}`;
